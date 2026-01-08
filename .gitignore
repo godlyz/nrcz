@@ -1,0 +1,69 @@
+# 环境变量和敏感配置
+.env
+.env.local
+.env.*.local
+*.env
+
+# 但保留示例文件
+!.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# 虚拟环境
+venv/
+ENV/
+env/
+.venv/
+
+# 测试和缓存
+.pytest_cache/
+.coverage
+htmlcov/
+.tox/
+.nox/
+.hypothesis/
+.benchmarks/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# 日志
+*.log
+logs/
+
+# 大型媒体文件（可选）
+# *.mp4
+# *.avi
+# *.mov
+
+# Firebase
+firebase-debug.log
+.firebase/
+
+# 数据文件（根据需要调整）
+# data/
